@@ -35,6 +35,16 @@ The raw dataset (`ecommerce_sample_dirty_dataset.xlsx`) contains transactional, 
 
 ### 2. Exploratory Analysis & Dashboarding (Power BI)
 * Built custom KPI cards, monthly trend lines, category bar charts, sales channel breakdowns, and top-product tables to evaluate business performance.
+<img width="1312" height="742" alt="Screenshot 2026-12-11 142104" src="https://github.com/user-attachments/assets/17122996-1c03-44af-9fae-71991c8cf25a" />
+
+
+
+
+
+
+
+
+
 ---
 ## Major Findings & KPIs
 ### Core Business KPIs
